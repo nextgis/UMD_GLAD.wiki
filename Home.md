@@ -48,7 +48,7 @@ Change **ulxgrid** to 73095
 
 Change **ulygrid** to 5439495
 
-_!!!NOTE: New GLAD datasets use tiling system based on decimal degrees projection and these parameters are not needed_
+_!!!NOTE: New GLAD datasets use tiling system based on decimal degrees projection and this parameters are not needed_
 
 Don’t change other parameters.
 
