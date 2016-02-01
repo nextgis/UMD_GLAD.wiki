@@ -8,7 +8,7 @@ of Maryland, College Park, USA and the NextGIS, Moscow, Russia. This
 module is designed to work with tiled Landsat composite data produced by the
 GLAD team.
 
-UMD GLAD classifier used Landsat-based multitemporal metrics as source data for change detections 
+UMD GLAD classifier use Landsat-based multitemporal metrics as source data for change detections 
 and bagged decision trees as classifier. User can add his own training datasets and perform image classification.
 Also plugin maight be used for metrics visualisation and image mosaicing.
 
