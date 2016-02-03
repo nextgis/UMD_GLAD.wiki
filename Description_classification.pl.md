@@ -209,3 +209,35 @@ close (OUT);
 system("$cpp -I\"C:/NextGIS_QGIS/GDAL/include\" -L\"C:/NextGIS_QGIS/GDAL/lib\" class.cpp -o class.exe -Wl,--stack,$memsize -static -lgdal");
 if (!-e "class.exe") {die "ERROR: C++ make samples (compiler failure)";}
 ```
+
+### 5. Build trees - used sample*.txt and tree.exe
+
+```perl
+```
+
+```perl
+```
+
+### 6. Analysed trees - used sample*.txt and tree.exe
+
+```perl
+```
+
+```perl
+```
+
+### 7. Classification - write class_class.cpp for tiles classification and compile
+
+```perl
+```
+
+```perl
+```
+
+### 8. Build out.vrt and exit
+
+```perl
+```
+
+```perl
+```
