@@ -54,6 +54,8 @@ Don’t change other parameters.
 
 Press **OK**.
 
+NOTE: Plugin create file settings.ini (in project folder)
+
 ![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/Screenshots/Settings.jpg?raw=true)
 -------------------
 ### Metric visualization
