@@ -1,20 +1,15 @@
 ### UMD GLAD classifier
 -------------------
-Landsat time-sequential metric visualization and classification
+UMD GLAD is Landsat time-sequential metric visualization and classification toolset.
 
-The Landsat time-sequential metric visualization and classification module was
-developed by the Global Land Analysis & Discovery (GLAD) team at the University
-of Maryland, College Park, USA and the NextGIS, Moscow, Russia. This
-module is designed to work with tiled Landsat composite data produced by the
-GLAD team.
+UMD GLAD was developed by the Global Land Analysis & Discovery (GLAD) team at the University
+of Maryland, College Park, USA and NextGIS, Moscow, Russia. This plugin is designed to work with tiled Landsat composite data produced by GLAD team.
 
-UMD GLAD classifier use Landsat-based multitemporal metrics as source data for change detections 
-and bagged decision trees as classifier. User can add his own training datasets and perform image classification.
-Also plugin maight be used for metrics visualisation and image mosaicing.
+UMD GLAD classifier uses Landsat-based multitemporal metrics as source data for change detection 
+and bagged decision trees as classification method. User can add his own training datasets and perform image classification. Plugin might be used for metrics visualisation and image mosaicing.
 
-
-_NOTE: Current version works with the previous Landsat-based metrics dataset_
-_(in newest Landsat metrics data used different tiles grid system and projection)_
+_NOTE: Current version works with the previous generation of Landsat-based metrics dataset_
+_(newer Landsat metrics use different tiling system and projection)_
 
 More information about Landsat-based metrics [Hansen M.C., Potapov P. V. et al. 2013](http://glad.geog.umd.edu/publications/high-resolution-global-maps-21-st-century-forest-cover-change)
 
@@ -22,33 +17,33 @@ Example data [RussianFarEast](https://yadi.sk/d/nEblRq_8nwRYT)
 
 -------------------
 ### Installing
-In current version plugin installed via special NextGIS-QGIS installer (ver.fef6e2b-21.08.2013)
+Currently plugin is installed via special NextGIS-QGIS installer (ver.fef6e2b-21.08.2013)
 
-_NOTE: Plugin needs compiled GDAL (c:\NextGIS_QGIS\GDAL), MinGW (c:\NextGIS_QGIS\MinGW) and special UMD tools (c:\NextGIS_QGIS\UMD), include classification.pl and tree.exe files._
+_NOTE: Plugin needs compiled GDAL (c:\NextGIS_QGIS\GDAL), MinGW (c:\NextGIS_QGIS\MinGW) and special UMD tools (c:\NextGIS_QGIS\UMD). It includes classification.pl and tree.exe files._
 
-After installation plugin can be activated via Manage and install plugins.
+After installation plugin can be activated via ```Manage and Install plugins```.
 
 ![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/images/modul.png?raw=true)
 -------------------
 ### Getting started, settings management
 * Create project folder (for example C:\UMD)
 
-_NOTE: If you want to perform several classification (for example separate forest/nonforest and loss/noloss) add additional folders_
+_NOTE: Add additional folders if you want to perform several classifications (for example, separate forest/nonforest and loss/noloss)_
 _for example C:\UMD\forest and C:\UMD\loss_
 
-Press button “Create new project” on UMD toolbar.
+Press “Create new project” on UMD toolbar.
 
 * Manage settings
 
-Type project name and select project folder and data folder (folder with tiles).
+Type in project name and select project folder and data folder (folder with tiles).
 
-_NOTE: You can increase “parallel process for tiles” for hight speed classification, but no more then computer core count._
+_NOTE: You can increase “parallel process for tiles” to speed up classification, but no more then number of processor cores._
 
 Change **ulxgrid** to 73095
 
 Change **ulygrid** to 5439495
 
-_!!!NOTE: New GLAD datasets use tiling system based on decimal degrees projection and this parameters are not needed_
+_!!!NOTE: New GLAD datasets use tiling system based on EPSG:4326 and these parameters are not needed_
 
 Don’t change other parameters.
 
@@ -57,13 +52,13 @@ Press **OK**.
 
 ![](https://github.com/IgorGlushkov/UMD_GLAD/blob/master/Screenshots/Settings.jpg?raw=true)
 
-NOTE: Plugin create file settings.ini (in project folder)
+NOTE: Plugin creates settings.ini file in project folder.
 
 -------------------
 ### Metric visualization
 Press “Create mosaic” button on UMD panel.
 
-In “Create mosaic” dialog select metric for making mosaic (for ex. you can make 2 mosaic first_* and last_* an use it for change detection mapping). 
+In “Create mosaic” dialog select metrics to create mosaic (for example, you can make 2 mosaic first_* and last_* an use it for change detection mapping). 
 
 RGB mosaic will be created based on channels that you chose.
 
